@@ -20,3 +20,29 @@
 .garage-car b{font-size:11px;color:#ffd49b}
 .garage-car em{position:absolute;right:9px;top:9px;font-style:normal;font-size:7px;letter-spacing:1px;color:#8be0b0}
 @media(max-width:700px){.mission-info{top:155px;left:10px;padding:8px 10px;max-width:185px}.mission-info strong{font-size:15px}.mission-info span{font-size:8px}.garage-cars{grid-template-columns:repeat(2,minmax(0,1fr))}.garage-car{min-height:112px}.garage-panel{padding:12px}}
+
+/* Player progression and mission selection */
+.game-top-actions{display:flex;gap:8px;align-items:center}
+.profile-chip{display:inline-block;margin-top:5px;color:#b8aeb9;font-size:9px;letter-spacing:1px}
+.profile-panel,.mission-board{width:min(1180px,100%);margin:10px 0;padding:16px 18px;background:#15111c;border:1px solid #f08a9166}
+.profile-panel label{display:flex;align-items:center;gap:12px;font-size:9px;letter-spacing:1px;color:#f2b46b}
+.profile-panel input{max-width:260px;padding:9px 11px;background:#0d0b12;border:1px solid #ffffff35;color:#fff;outline:none}
+.profile-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:15px 0}
+.profile-stats span{display:flex;flex-direction:column;gap:5px;padding:11px;background:#0d0b12;border:1px solid #ffffff1e}
+.profile-stats small{font-size:8px;letter-spacing:1.5px;color:#f08a91}
+.profile-stats b{font:700 21px 'Barlow Condensed';color:#ffe0ae}
+.profile-panel p{margin:0;color:#aaa0ab;font-size:10px}
+.mission-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mission-option{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:140px;padding:13px;text-align:left;background:#0e0c13;border:1px solid #ffffff25;color:#f6f0e9}
+.mission-option.active{border-color:#f2b46b;background:#211923}
+.mission-option small{font-size:8px;letter-spacing:1.5px;color:#f08a91}
+.mission-option strong{font:700 18px 'Barlow Condensed';letter-spacing:.6px}
+.mission-option span{font-size:9px;color:#aaa0ab}
+.mission-option b{margin-top:auto;font-size:10px;color:#ffd49b}
+.mission-option em{position:absolute;right:9px;top:9px;font-style:normal;font-size:7px;letter-spacing:1px;color:#8be0b0}
+.upgrade-row{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:14px;padding:12px;background:#0d0b12;border:1px solid #ffffff22}
+.upgrade-row div{display:flex;flex-direction:column;gap:5px}
+.upgrade-row strong{font:700 16px 'Barlow Condensed';letter-spacing:.7px}
+.upgrade-row small{font-size:9px;color:#aaa0ab}
+.upgrade-row button{padding:10px 13px;background:#f16e83;border:0;color:#170e16;font-size:9px;font-weight:800;letter-spacing:.8px}
+@media(max-width:700px){.game-top-actions{gap:5px}.game-top-actions .icon-btn{font-size:8px;padding:8px}.profile-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-options{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-option{min-height:120px}.profile-panel,.mission-board{padding:12px}.upgrade-row{align-items:flex-start;flex-direction:column}.profile-panel label{align-items:flex-start;flex-direction:column}}
