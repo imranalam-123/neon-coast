@@ -5,7 +5,8 @@ An original cinematic coastal-city game prototype built with React, Vite, Three.
 ## Current prototype features
 
 - Cinematic landing page and in-browser game launcher
-- Procedurally generated coastal city with roads, buildings, palms, ocean, sky, and lighting
+- Expanded 15×15 procedural coastal-city block layout with a denser downtown, wider road grid, road markings, intersection details, palms, ocean, sky, and lighting
+- More detailed third-person player avatar with simple limb animation
 - Third-person camera
 - Drivable sports car with throttle, reverse, braking, drag, speed-sensitive steering, and handbrake grip reduction
 - Walking mode (press E to switch)
@@ -62,6 +63,8 @@ Cloud saves are stored per authenticated user and save slot. Row Level Security 
 | Key | Action |
 |---|---|
 | W / A / S / D or arrows | Drive / move |
+| Page Up / Page Down | Accelerate / brake while driving |
+| Page Right | Steer right while driving |
 | E | Switch between car and walking |
 | Shift | Sprint while walking |
 | Space | Handbrake |
@@ -74,4 +77,4 @@ Cloud saves are stored per authenticated user and save slot. Row Level Security 
 
 ## Development status
 
-This is an evolving early-stage prototype, not a finished commercial-scale open-world game. Driving now has arcade-style acceleration, reverse, braking, drag, speed-sensitive steering, and a handbrake grip reduction; it is not a full rigid-body simulation. Pedestrians make a simple local avoidance adjustment around the player. Police steer and accelerate toward the player, but do not yet use road-aware pathfinding or sophisticated pursuit tactics. Traffic still follows simple looping lanes. Building collision is currently an approximate axis-aligned box check, not a full physics engine; traffic avoidance is a local player-distance response, not full multi-car lane planning. Vehicle-to-vehicle collision, robust road-aware navigation, character animations, mission scripting beyond the four checkpoint objectives, audio, multiplayer, and production account management (password reset, provider login, and account deletion) remain future milestones. Player progress is saved in browser localStorage on the same browser/device; clearing site data or switching browsers/devices will not transfer it. The Supabase account and cloud-save integration is connected to the Neon Coast Studio project. The `player_saves` table and per-user RLS policies have been applied to the live database. The frontend uses the project's public publishable key; database access is restricted by RLS. Configure allowed redirect URLs and email confirmation settings in Supabase Auth before production deployment.
+This is an evolving early-stage prototype, not a finished commercial-scale open-world game. The expanded city branch is still built from procedural Three.js geometry; it does not yet contain photorealistic scanned buildings, licensed vehicle models, a motion-captured human character, or a full authored city asset pack. The player avatar has a simple procedural limb animation rather than a production character rig. Driving now has arcade-style acceleration, reverse, braking, drag, speed-sensitive steering, and a handbrake grip reduction; it is not a full rigid-body simulation. Pedestrians make a simple local avoidance adjustment around the player. Police steer and accelerate toward the player, but do not yet use road-aware pathfinding or sophisticated pursuit tactics. Traffic still follows simple looping lanes. Building collision is currently an approximate axis-aligned box check, not a full physics engine; traffic avoidance is a local player-distance response, not full multi-car lane planning. Vehicle-to-vehicle collision, robust road-aware navigation, character animations, mission scripting beyond the four checkpoint objectives, audio, multiplayer, and production account management (password reset, provider login, and account deletion) remain future milestones. Player progress is saved in browser localStorage on the same browser/device; clearing site data or switching browsers/devices will not transfer it. The Supabase account and cloud-save integration is connected to the Neon Coast Studio project. The `player_saves` table and per-user RLS policies have been applied to the live database. The frontend uses the project's public publishable key; database access is restricted by RLS. Configure allowed redirect URLs and email confirmation settings in Supabase Auth before production deployment.
