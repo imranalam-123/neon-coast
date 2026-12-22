@@ -46,3 +46,29 @@
 .upgrade-row small{font-size:9px;color:#aaa0ab}
 .upgrade-row button{padding:10px 13px;background:#f16e83;border:0;color:#170e16;font-size:9px;font-weight:800;letter-spacing:.8px}
 @media(max-width:700px){.game-top-actions{gap:5px}.game-top-actions .icon-btn{font-size:8px;padding:8px}.profile-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-options{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-option{min-height:120px}.profile-panel,.mission-board{padding:12px}.upgrade-row{align-items:flex-start;flex-direction:column}.profile-panel label{align-items:flex-start;flex-direction:column}}
+
+/* Save slots, account access and 3D showroom */
+.save-slots{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:14px 0}
+.save-slots strong{width:100%;font-size:9px;letter-spacing:1.4px;color:#f2b46b}
+.save-slots button,.showroom-actions button{padding:9px 12px;background:#0d0b12;border:1px solid #ffffff35;color:#eee;font-size:9px;letter-spacing:.8px}
+.save-slots button.active{border-color:#f2b46b;color:#ffd49b}
+.mission-option.locked{opacity:.45;cursor:not-allowed;filter:grayscale(.5)}
+.showroom-panel{max-width:1180px}
+.showroom-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.8fr);gap:16px;margin:12px 0}
+.showroom-preview{position:relative;height:300px;overflow:hidden;border:1px solid #ffffff22;background:#100e18}
+.showroom-preview canvas{width:100%;height:100%}
+.showroom-preview>span{position:absolute;bottom:10px;left:12px;font-size:8px;letter-spacing:1.2px;color:#c7bac8;pointer-events:none}
+.showroom-details{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:12px;background:#0d0b12;border:1px solid #ffffff22}
+.showroom-details>small{font-size:8px;letter-spacing:1.5px;color:#f08a91}
+.showroom-details h3{margin:0;font:800 30px 'Barlow Condensed'}
+.showroom-details p{margin:0;color:#aaa0ab;font-size:11px}
+.showroom-details>strong{font:700 21px 'Barlow Condensed';color:#ffd49b}
+.showroom-actions{display:flex;gap:8px;margin-top:auto}
+.showroom-buy{padding:11px 14px;background:#f16e83;border:0;color:#170e16;font-size:9px;font-weight:800;letter-spacing:.8px}
+.account-panel{width:min(1180px,100%);margin:10px 0;padding:16px 18px;background:#15111c;border:1px solid #f08a9166}
+.account-panel p{color:#c5bac6;font-size:11px}
+.account-panel label{display:flex;flex-direction:column;gap:6px;margin:10px 0;font-size:9px;letter-spacing:1px;color:#f2b46b}
+.account-panel input{max-width:360px;padding:10px;background:#0d0b12;border:1px solid #ffffff35;color:#fff}
+.account-panel button:disabled{opacity:.4;cursor:not-allowed}
+.cloud-status{display:block;margin-top:12px;color:#f2b46b;font-size:9px;letter-spacing:.7px}
+@media(max-width:700px){.showroom-layout{grid-template-columns:1fr}.showroom-preview{height:230px}.showroom-details{min-height:190px}.save-slots button{flex:1}.account-panel{padding:12px}}
