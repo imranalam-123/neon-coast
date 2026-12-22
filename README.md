@@ -7,12 +7,13 @@ An original cinematic coastal-city game prototype built with React, Vite, Three.
 - Cinematic landing page and in-browser game launcher
 - Procedurally generated coastal city with roads, buildings, palms, ocean, sky, and lighting
 - Third-person camera
-- Drivable sports car and walking mode (press E to switch)
+- Drivable sports car with throttle, reverse, braking, drag, speed-sensitive steering, and handbrake grip reduction
+- Walking mode (press E to switch)
 - WASD / arrow-key controls, Shift sprint, Space handbrake
 - Mission checkpoints with cash rewards
-- Wanted-level test control (R) and a basic pursuing police vehicle
+- Wanted-level test control (R) and a steering police pursuit that accelerates toward the player and slows the player at close range
 - Moving ambient traffic vehicles
-- Wandering pedestrian NPCs
+- Wandering pedestrians that try to step away from the player
 - Mini-map, speed, cash and wanted HUD
 - Day/night presentation toggle
 
@@ -44,4 +45,4 @@ npm run preview
 
 ## Development status
 
-This is an evolving early-stage prototype, not a finished commercial-scale open-world game. Traffic and pedestrians are ambient procedural prototypes; the police pursuit is a simple follow behavior. Robust vehicle physics, road-aware navigation, collision/avoidance, character animations, mission scripting, persistent saves, audio, and multiplayer remain future milestones.
+This is an evolving early-stage prototype, not a finished commercial-scale open-world game. Driving now has arcade-style acceleration, reverse, braking, drag, speed-sensitive steering, and a handbrake grip reduction; it is not a full rigid-body simulation. Pedestrians make a simple local avoidance adjustment around the player. Police steer and accelerate toward the player, but do not yet use road-aware pathfinding or sophisticated pursuit tactics. Traffic still follows simple looping lanes. Robust collision handling, vehicle-to-vehicle avoidance, character animations, mission scripting, persistent saves, audio, and multiplayer remain future milestones.
